@@ -1,0 +1,9 @@
+API_KEY = "your_alpaca_api_key"
+API_SECRET = "your_alpaca_api_secret"
+BASE_URL = "https://paper-api.alpaca.markets"  # Use the paper trading URL for testing
+TIMEFRAME = "1D"  # Timeframe for trading data
+SYMBOLS = ["AAPL", "TSLA", "GOOGL"]  # List of stock symbols to trade
+INITIAL_CAPITAL = 10000  # Starting capital for trading
+RISK_PER_TRADE = 0.01  # Risk per trade as a fraction of total capital
+MODEL_PATH = "src/models/ml_model.pkl"  # Path to the trained model file
+LOGGING_LEVEL = "INFO"  # Logging level for the application

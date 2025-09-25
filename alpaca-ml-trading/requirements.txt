@@ -1,0 +1,25 @@
+alpaca-ml-trading
+├── src
+│   ├── main.py
+│   ├── alpaca_api
+│   │   └── client.py
+│   ├── data
+│   │   └── fetcher.py
+│   ├── models
+│   │   └── trainer.py
+│   ├── strategies
+│   │   └── self_learning.py
+│   └── utils
+│       └── helpers.py
+├── requirements.txt
+├── .env.example
+└── README.md
+
+numpy
+pandas
+scikit-learn
+alpaca-trade-api
+matplotlib
+tensorflow
+requests
+python-dotenv

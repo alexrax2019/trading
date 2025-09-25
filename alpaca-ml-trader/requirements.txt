@@ -1,0 +1,7 @@
+numpy
+pandas
+scikit-learn
+alpaca-trade-api
+python-dotenv
+matplotlib
+tensorflow  # or pytorch, depending on your ML framework choice
